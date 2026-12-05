@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GMA3 DataVersion="2.0.2.0">
+	<Plugin Name="ThemesCouleur" Version="3.8.0">
+		<ComponentLua Name="ThemesCouleur" FileName="ThemesCouleur.lua"/>
+	</Plugin>
+</GMA3>
